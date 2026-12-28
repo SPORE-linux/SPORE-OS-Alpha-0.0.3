@@ -4,10 +4,10 @@
 
 # SPORE OS
 
-### Lightweight Void Linux distribution with a custom Python, GTK3 & Cairo desktop ecosystem
+### Lightweight Linux distribution with a custom Python, GTK3 & Cairo desktop ecosystem
 
 ![Release](https://shields.io)
-![Base](https://shields.io)
+![Arch](https://shields.io)
 ![Wayland](https://shields.io)
 ![License](https://shields.io)
 
@@ -19,13 +19,13 @@
 
 ## Overview
 
-**SPORE OS** is an independent desktop operating system built on top of **Void Linux (`x86_64`)** and **runit**. Instead of relying on standard desktop environments, the entire visual shell is written from scratch in **Python 3**, **GTK3**, and **Cairo** over **labwc** (Wayland).
+**SPORE OS** is an independent, minimalist desktop operating system (`x86_64`) featuring a complete visual environment written from scratch in **Python 3**, **GTK3**, and **Cairo** over **labwc** (Wayland).
 
 - **Minimal Footprint:** ~550 MB RAM at idle.
 - **Custom Desktop Shell:** Custom dock/panel, live notification daemon, native settings center, `spor-terminal`, lockscreen, widgets, and OOBE first-run setup wizard.
 - **Adaptive Visual Engine:** Automatically extracts dominant colors from your active wallpaper and updates UI accents in real time.
 - **Original Icon & Cursor Pack:** Handcrafted SVG icon set and custom cursor theme designed specifically for SPORE OS.
-- **OTA Rolling Patches:** Base releases stay frozen here, while hotfixes (`0.0.3.x`) are delivered seamlessly through [`SPORE-linux/spore-updates`](https://github.com).
+- **OTA Rolling Updates:** Fast hotfixes and incremental patches are delivered seamlessly across releases via [`SPORE-linux/spore-updates`](https://github.com).
 
 ---
 

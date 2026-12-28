@@ -1,14 +1,14 @@
 # Contributing to SPORE OS
 
-`main` is the core release branch for **SPORE OS Alpha 0.0.3**. Urgent hotfixes (`0.0.3.x`) are deployed through `SPORE-linux/spore-updates` before being merged into the next major milestone.
+`main` is the core release branch for **SPORE OS**. Incremental patches and fast hotfixes across releases are delivered via `SPORE-linux/spore-updates` before being consolidated into major milestones.
 
 ## Development Workflow
 
-1. **Task Assignment:** Specific modules or features are assigned to trusted contributors.
-2. **Review & Integration:** Completed modules are reviewed directly by the project lead before being merged into the main codebase and OTA update channel.
-3. **AI-Assisted Code Policy:** Contributions created with AI assistance are welcome **only if you fully understand the code and can clearly explain how every part of it works**. Blindly copy-pasted code without explanation will be rejected.
+1. **Task Assignment & Review:** Specific modules or features can be assigned to contributors and are reviewed directly by the project lead before being merged into the main codebase.
+2. **Code Quality & Style:** Contributions (including AI-assisted code) are accepted if the implementation **works reliably**, matches the **visual and architectural style** of SPORE OS, and the author understands at least the core logic of how it works.
+3. **Clean & Self-Contained:** High-quality, well-structured solutions are always welcome.
 
-## System Architecture & Commands
+## System Commands
 
 | Command | Purpose |
 | :--- | :--- |
