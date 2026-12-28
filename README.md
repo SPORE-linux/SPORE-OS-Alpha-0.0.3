@@ -70,7 +70,7 @@ Found a bug, visual glitch, or have an idea for SPORE OS? Reach out directly:
 
 - **GitHub Issues:** Open a ticket in the **Issues** tab of this repository.
 - **Telegram Organization Channel:** `@SPORE_linux` *(update with your exact link)*
-- **Developer Discord / Telegram:** `rusl0n` *(update with your exact handle/invite)*
+- **Developer Discord / Telegram:** `@rusl0n773` *(update with your exact handle/invite)*
 
 ---
 
