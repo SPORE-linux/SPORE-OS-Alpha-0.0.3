@@ -77,3 +77,20 @@ Found a bug, visual glitch, or have an idea for SPORE OS? Reach out directly:
 ## License & Usage Terms
 
 This project is **Source-Available for Personal Use Only**. You are welcome to inspect the code and run SPORE OS on your own hardware, but **creating derivative Linux distributions, commercial use, or rebranding is strictly prohibited**. See the [LICENSE](LICENSE) file for full details.
+
+## ⬇️ Download & Verification
+
+* **Direct ISO Download (~2.3 GB):** [SPORE-OS-0.0.3-alpha-x86_64.iso](https://archive.org/download/spore-os-0.0.3-alpha-x-86-64/SPORE-OS-0.0.3-alpha-x86_64.iso)
+* **Internet Archive Page (ISO + Torrent):** [archive.org/details/spore-os-0.0.3-alpha-x-86-64](https://archive.org/details/spore-os-0.0.3-alpha-x-86-64)
+* **SHA256 Checksum:**
+  ```text
+  ce1193a79ebb651e2b45f84a9613ca0a1f7a0bfa80e3ffe3759eadffb8c3ceef
+  ```
+
+> **Note:** Alpha 0.0.3 is an early public release. Built-in Over-The-Air (OTA) updates are active out of the box and deliver patches, new wallpapers, icons, and UI refinements directly from [`spore-updates`](https://github.com/SPORE-linux/spore-updates).
+
+## 💬 Community & Support
+
+* **Telegram Channel:** [t.me/SPOREOSfern](https://t.me/SPOREOSfern)
+* **Developer Discord:** `@rusl0n773`
+* **Bug Reports & Ideas:** [GitHub Issues](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/issues)
