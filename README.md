@@ -11,7 +11,7 @@
 ![Wayland](https://shields.io)
 ![License](https://shields.io)
 
-[**Download ISO**](#-installation--download) • [**Screenshots**](#-screenshots) • [**Contributing**](#contributing) • [**Telegram**](https://t.me) • [**Discord**](#community--bug-reports)
+[**Download ISO**](#-installation--download) • [**Screenshots**](#-screenshots) • [**Contributing**](CONTRIBUTING.md) • [**Security**](SECURITY.md) • [**Community**](#community--bug-reports)
 
 </div>
 
@@ -29,6 +29,31 @@
 
 ---
 
+## Screenshots
+
+<div align="center">
+  <table>
+    <tr>
+      <td><img src=".github/assets/desktop-main.png" alt="SPORE OS Desktop" width="420"></td>
+      <td><img src=".github/assets/theme-green.png" alt="Adaptive Green Theme" width="420"></td>
+    </tr>
+    <tr>
+      <td align="center"><sub>Desktop & Top Panel</sub></td>
+      <td align="center"><sub>Adaptive Engine — Forest Green</sub></td>
+    </tr>
+    <tr>
+      <td><img src=".github/assets/theme-blue.png" alt="Adaptive Blue Theme" width="420"></td>
+      <td><img src=".github/assets/theme-purple.png" alt="Adaptive Purple Theme" width="420"></td>
+    </tr>
+    <tr>
+      <td align="center"><sub>Adaptive Engine — Alpine Blue</sub></td>
+      <td align="center"><sub>Adaptive Engine — Twilight</sub></td>
+    </tr>
+  </table>
+</div>
+
+---
+
 ## Installation & Download
 
 Because ISO images exceed standard Git repository file limits, official `.iso` builds are hosted externally and linked below:
@@ -39,23 +64,13 @@ Because ISO images exceed standard Git repository file limits, official `.iso` b
 
 ---
 
-## Screenshots
-
-> Add your desktop screenshots to `.github/assets/` (e.g., `desktop-1.png`, `desktop-2.png`) and uncomment the lines below:
-> ```markdown
-> ![Desktop Overview](.github/assets/desktop-1.png)
-> ![Widgets & Settings](.github/assets/desktop-2.png)
-> ```
-
----
-
 ## Community & Bug Reports
 
 Found a bug, visual glitch, or have an idea for SPORE OS? Reach out directly:
 
 - **GitHub Issues:** Open a ticket in the **Issues** tab of this repository.
-- **Telegram Organization Channel:** `@SPORE_linux` *(replace with your exact channel link)*
-- **Developer Discord / Telegram:** `rusl0n` *(replace with your exact handle/invite)*
+- **Telegram Organization Channel:** `@SPORE_linux` *(update with your exact link)*
+- **Developer Discord / Telegram:** `rusl0n` *(update with your exact handle/invite)*
 
 ---
 
