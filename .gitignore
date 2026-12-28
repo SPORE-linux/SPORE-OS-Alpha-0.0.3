@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.pre_oobe_bak
+.DS_Store
