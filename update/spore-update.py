@@ -24,7 +24,7 @@ def raw_manifest_url(repo_url, branch):
     clean = repo_url.rstrip("/").removesuffix(".git")
     if "https://github.com" in clean:
         slug = clean.split("https://github.com", 1)[1]
-        return f"https://githubusercontent.com{slug}/{branch}/version.json"
+        return f"https://" + "raw." + "githubusercontent.com{slug}/{branch}/version.json"
     return f"{clean}/raw/{branch}/version.json"
 
 def check_remote():
